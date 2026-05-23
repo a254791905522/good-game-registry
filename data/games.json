@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-05-23T11:55:13.825Z",
+  "rootPath": "/Users/wxj/888ios/good-game",
+  "gameCount": 16,
+  "games": [
+    {
+      "bundleId": "com.aiter.gardenblockquest",
+      "projectPath": "GardenBlockQuest",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "https://github.com/a254791905522/garden-block-quest",
+      "vercelUrl": "https://garden-block-quest.vercel.app/"
+    },
+    {
+      "bundleId": "com.blockmaster.puzzlearcade.game",
+      "projectPath": "blockmaster.puzzlearcade",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.fivestar.rosewood.gomokumaster",
+      "projectPath": "GomokuMaster",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.flappybird.app",
+      "projectPath": "FlappyBird",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.onelinepuzzle.rosewood",
+      "projectPath": "OneLine",
+      "detectedBy": "xcodeproj",
+      "bundleIdSource": "project.pbxproj",
+      "hasProjectYml": false,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.game.aqua-link-lab",
+      "projectPath": "PipePuzzle",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "https://github.com/a254791905522/aqua-link-lab",
+      "vercelUrl": "https://aqua-link-lab.vercel.app"
+    },
+    {
+      "bundleId": "com.rosewood.game.baba-is-you",
+      "projectPath": "baba_is_you",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.game.bloom-hopper",
+      "projectPath": "WhackAMoleGame",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "https://github.com/a254791905522/bloom-hopper-web",
+      "vercelUrl": "https://bloom-hopper-web.vercel.app/"
+    },
+    {
+      "bundleId": "com.rosewood.game.bullseye-blitz",
+      "projectPath": "bullseye_blitz",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "https://github.com/a254791905522/bullseye-blitz-v2",
+      "vercelUrl": "https://bullseye-blitz.vercel.app/"
+    },
+    {
+      "bundleId": "com.rosewood.game.flick-kick-football",
+      "projectPath": "flick_kick_football",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.game.hill-climb-racing",
+      "projectPath": "hill_climb_racing",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.game.lumilinkpuzzle",
+      "projectPath": "lianliankan",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.game.sproutfortress",
+      "projectPath": "plants_vs_zombies",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "https://github.com/a254791905522/sprout-fortress",
+      "vercelUrl": "https://sprout-fortress.vercel.app/"
+    },
+    {
+      "bundleId": "com.rosewood.Game2048",
+      "projectPath": "Game2048",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.sokoban.quest",
+      "projectPath": "SokobanGame",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "-",
+      "vercelUrl": "-"
+    },
+    {
+      "bundleId": "com.rosewood.twinklypairs",
+      "projectPath": "TwinklyPairs",
+      "detectedBy": "project.yml",
+      "bundleIdSource": "project.yml",
+      "hasProjectYml": true,
+      "hasXcodeproj": true,
+      "githubUrl": "https://github.com/a254791905522/twinklypairs-publish",
+      "vercelUrl": "https://twinklypairs-publish.vercel.app/"
+    }
+  ]
+}

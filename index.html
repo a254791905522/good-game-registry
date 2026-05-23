@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game Registry</title>
+    <link rel="stylesheet" href="./assets/app.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <div class="topbar-copy">
+          <p class="eyebrow">Dashboard</p>
+          <h1>Game Registry</h1>
+          <p class="topbar-subtitle">Read-only list generated from the local game repository.</p>
+        </div>
+        <div data-summary class="topbar-summary"></div>
+      </header>
+
+      <div data-state class="state-panel"></div>
+      <section data-game-list class="table-region"></section>
+    </main>
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>

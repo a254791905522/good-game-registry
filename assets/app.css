@@ -1,0 +1,274 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: #f3f6fb;
+  color: #1f2937;
+  --panel-bg: #ffffff;
+  --panel-border: #d8e1ee;
+  --panel-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+  --muted-text: #6b7280;
+  --header-bg: #f8fafc;
+  --link: #2563eb;
+  --row-hover: #f8fbff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg, #f3f6fb);
+  color: var(--color, #1f2937);
+}
+
+.page-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 20px;
+  padding: 24px 28px;
+  box-shadow: var(--panel-shadow);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.topbar-subtitle {
+  margin: 10px 0 0;
+  color: var(--muted-text);
+}
+
+.topbar-summary,
+.summary-strip,
+.state-panel,
+.table-panel {
+  background: var(--panel-bg);
+}
+
+.summary-strip {
+  display: flex;
+  gap: 16px;
+}
+
+.summary-item {
+  min-width: 120px;
+  padding: 14px 16px;
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  background: var(--header-bg);
+}
+
+.summary-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.summary-value {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.state-panel {
+  margin-top: 16px;
+  border-radius: 16px;
+  color: var(--muted-text);
+}
+
+.state-panel:empty {
+  display: none;
+}
+
+.table-region {
+  margin-top: 20px;
+}
+
+.game-group + .game-group {
+  margin-top: 24px;
+}
+
+.game-group-title {
+  margin: 0 0 10px;
+  padding: 0 4px;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #0f172a;
+}
+
+.table-panel {
+  border: 1px solid var(--panel-border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--panel-shadow);
+}
+
+.game-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.game-table thead {
+  background: var(--header-bg);
+}
+
+.game-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.game-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #e8eef7;
+  vertical-align: middle;
+}
+
+.game-table tbody tr:hover {
+  background: var(--row-hover);
+}
+
+.game-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.game-table th:nth-child(1),
+.game-table td:nth-child(1) {
+  width: 56%;
+}
+
+.game-table th:nth-child(2),
+.game-table td:nth-child(2),
+.game-table th:nth-child(3),
+.game-table td:nth-child(3) {
+  width: 22%;
+}
+
+.bundle-cell {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.table-link {
+  color: var(--link);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.table-link:hover {
+  text-decoration: underline;
+}
+
+.empty-cell {
+  color: #94a3b8;
+}
+
+@media (max-width: 900px) {
+  .page-shell {
+    padding: 16px 12px 32px;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 16px;
+  }
+
+  .topbar-summary {
+    width: 100%;
+  }
+
+  .summary-strip {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .summary-item {
+    min-width: 0;
+    flex: 1 1 140px;
+  }
+
+  .summary-value {
+    overflow-wrap: anywhere;
+  }
+
+  .game-group + .game-group {
+    margin-top: 20px;
+  }
+
+  .game-group-title {
+    margin-bottom: 8px;
+    padding: 0 2px;
+    font-size: 16px;
+  }
+
+  .table-panel {
+    overflow-x: visible;
+  }
+
+  .game-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .game-table th,
+  .game-table td {
+    padding: 14px 12px;
+    font-size: 12px;
+  }
+
+  .game-table th:nth-child(1),
+  .game-table td:nth-child(1) {
+    width: 52%;
+  }
+
+  .game-table th:nth-child(2),
+  .game-table td:nth-child(2),
+  .game-table th:nth-child(3),
+  .game-table td:nth-child(3) {
+    width: 24%;
+  }
+
+  .bundle-cell {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-overflow: clip;
+  }
+
+  .table-link {
+    font-size: 12px;
+  }
+}
